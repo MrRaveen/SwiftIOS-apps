@@ -6,7 +6,7 @@ struct HomeView: View {
     // Best scores shown on the mode cards
     @AppStorage(GameMode.tapFrenzy.bestScoreKey) private var tapFrenzyBest = 0
     @AppStorage(GameMode.lightItUp.bestScoreKey) private var lightItUpBest = 0
-
+    @AppStorage(GameMode.lightItUp.bestScoreKey) private var quizBest = 0;
     var body: some View {
         ZStack(alignment: .topTrailing) {
             GameBackground()
@@ -16,6 +16,7 @@ struct HomeView: View {
                     logo
                     modeCard(.tapFrenzy, best: tapFrenzyBest)
                     modeCard(.lightItUp, best: lightItUpBest)
+                    modeCard(.quiz, best: quizBest)
                 }
                 .padding(.horizontal, 20)
                 .padding(.top, 56)
@@ -138,6 +139,7 @@ struct HomeView: View {
         switch mode {
         case .tapFrenzy: GameView()
         case .lightItUp: LightItUpView()
+        case .quiz: quizView()
         }
     }
 }

@@ -42,6 +42,7 @@ extension GameMode {
         switch self {
         case .tapFrenzy: return "Smash the button for 10 seconds. Chase combos, dodge the traps."
         case .lightItUp: return "Hit the lit card before it goes dark. 4 levels, 3 lives."
+        case .quiz: return "test your knowladge"
         }
     }
 
@@ -49,6 +50,7 @@ extension GameMode {
         switch self {
         case .tapFrenzy: return "hand.tap.fill"
         case .lightItUp: return "lightbulb.fill"
+        case .quiz: return "questionmark.circle.fill"
         }
     }
 
@@ -56,6 +58,7 @@ extension GameMode {
         switch self {
         case .tapFrenzy: return Constants.accentsBlue
         case .lightItUp: return Constants.neonViolet
+        case .quiz: return Constants.neonCyan
         }
     }
 }

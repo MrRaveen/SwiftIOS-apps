@@ -89,11 +89,13 @@ enum GameLogic {
 enum GameMode: CaseIterable {
     case tapFrenzy
     case lightItUp
+    case quiz
 
     var title: String {
         switch self {
         case .tapFrenzy: return "Tap Frenzy"
         case .lightItUp: return "Light It Up"
+        case .quiz: return "quiz"
         }
     }
 
@@ -102,6 +104,7 @@ enum GameMode: CaseIterable {
         switch self {
         case .tapFrenzy: return "bestScore.tapFrenzy"
         case .lightItUp: return "bestScore.lightItUp"
+        case .quiz: return "bestScore.quiz"
         }
     }
 }

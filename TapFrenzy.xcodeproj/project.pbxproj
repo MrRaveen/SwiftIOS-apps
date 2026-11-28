@@ -7,7 +7,9 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		B73B802F55FDF06A2C728C50 /* TapFrenzyApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E55F91FBCE8184671DF26D7 /* TapFrenzyApp.swift */; };
+		3F5355CA475348AB4598D3F2 /* GameLogicTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08373860A73CDF7E3B19B73E /* GameLogicTests.swift */; };
+		4FF198C9C17A1D06E898BD54 /* GameLogic.swift in Sources */ = {isa = PBXBuildFile; fileRef = C66BEC1D1F68205A7A8CF4DC /* GameLogic.swift */; };
+		6991864230BAAC2400C1D977 /* quizView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6991864130BAAC2400C1D977 /* quizView.swift */; };
 		6D2F8B41EA5C7031F9A82B01 /* Card.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C1E7A30D94B6F2208E71A01 /* Card.swift */; };
 		6D2F8B41EA5C7031F9A82B02 /* CardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C1E7A30D94B6F2208E71A02 /* CardView.swift */; };
 		6D2F8B41EA5C7031F9A82B03 /* GameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C1E7A30D94B6F2208E71A03 /* GameView.swift */; };
@@ -16,20 +18,19 @@
 		6D2F8B41EA5C7031F9A82B06 /* LightItUpView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C1E7A30D94B6F2208E71A06 /* LightItUpView.swift */; };
 		6D2F8B41EA5C7031F9A82B07 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C1E7A30D94B6F2208E71A07 /* SettingsView.swift */; };
 		6D2F8B41EA5C7031F9A82B08 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C1E7A30D94B6F2208E71A08 /* Theme.swift */; };
-		4FF198C9C17A1D06E898BD54 /* GameLogic.swift in Sources */ = {isa = PBXBuildFile; fileRef = C66BEC1D1F68205A7A8CF4DC /* GameLogic.swift */; };
-		3F5355CA475348AB4598D3F2 /* GameLogicTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08373860A73CDF7E3B19B73E /* GameLogicTests.swift */; };
 		A88AFC012C073E6BC81ACF2A /* TapFrenzyUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24D9888E46D76EF769B20844 /* TapFrenzyUITests.swift */; };
+		B73B802F55FDF06A2C728C50 /* TapFrenzyApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E55F91FBCE8184671DF26D7 /* TapFrenzyApp.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
-		FDA9C6BF294ECA1E1CE81390 /* PBXContainerItemProxy */ = {
+		8D4BA0B21411498221162BBB /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = B61767D7DB558A1F1E497FF2;
 			remoteInfo = TapFrenzy;
 		};
-		8D4BA0B21411498221162BBB /* PBXContainerItemProxy */ = {
+		FDA9C6BF294ECA1E1CE81390 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
 			proxyType = 1;
@@ -39,7 +40,11 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		08373860A73CDF7E3B19B73E /* GameLogicTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameLogicTests.swift; sourceTree = "<group>"; };
 		1E55F91FBCE8184671DF26D7 /* TapFrenzyApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TapFrenzyApp.swift; sourceTree = "<group>"; };
+		24D9888E46D76EF769B20844 /* TapFrenzyUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TapFrenzyUITests.swift; sourceTree = "<group>"; };
+		380E82AAABEE3D73FDD91FAE /* TapFrenzyUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TapFrenzyUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		40EA61766946C0CEBF0945B4 /* TapFrenzy.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TapFrenzy.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		5C1E7A30D94B6F2208E71A01 /* Card.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Card.swift; sourceTree = "<group>"; };
 		5C1E7A30D94B6F2208E71A02 /* CardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardView.swift; sourceTree = "<group>"; };
 		5C1E7A30D94B6F2208E71A03 /* GameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameView.swift; sourceTree = "<group>"; };
@@ -48,12 +53,9 @@
 		5C1E7A30D94B6F2208E71A06 /* LightItUpView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LightItUpView.swift; sourceTree = "<group>"; };
 		5C1E7A30D94B6F2208E71A07 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
 		5C1E7A30D94B6F2208E71A08 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
-		C66BEC1D1F68205A7A8CF4DC /* GameLogic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameLogic.swift; sourceTree = "<group>"; };
-		08373860A73CDF7E3B19B73E /* GameLogicTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameLogicTests.swift; sourceTree = "<group>"; };
-		24D9888E46D76EF769B20844 /* TapFrenzyUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TapFrenzyUITests.swift; sourceTree = "<group>"; };
-		40EA61766946C0CEBF0945B4 /* TapFrenzy.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TapFrenzy.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6991864130BAAC2400C1D977 /* quizView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = quizView.swift; sourceTree = "<group>"; };
 		B5E1B14352B97D72F1BCC45F /* TapFrenzyTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TapFrenzyTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		380E82AAABEE3D73FDD91FAE /* TapFrenzyUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TapFrenzyUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C66BEC1D1F68205A7A8CF4DC /* GameLogic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameLogic.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -81,6 +83,32 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		0F4A94EC4B20B287560995E2 /* TapFrenzyUITests */ = {
+			isa = PBXGroup;
+			children = (
+				24D9888E46D76EF769B20844 /* TapFrenzyUITests.swift */,
+			);
+			path = TapFrenzyUITests;
+			sourceTree = "<group>";
+		};
+		1BADDC1D73C1A20F347483E1 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				40EA61766946C0CEBF0945B4 /* TapFrenzy.app */,
+				B5E1B14352B97D72F1BCC45F /* TapFrenzyTests.xctest */,
+				380E82AAABEE3D73FDD91FAE /* TapFrenzyUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		24DFAD7E3B56719996E6F208 /* TapFrenzyTests */ = {
+			isa = PBXGroup;
+			children = (
+				08373860A73CDF7E3B19B73E /* GameLogicTests.swift */,
+			);
+			path = TapFrenzyTests;
+			sourceTree = "<group>";
+		};
 		8D3FC6DB5D0827F168A73277 = {
 			isa = PBXGroup;
 			children = (
@@ -104,55 +132,31 @@
 				5C1E7A30D94B6F2208E71A07 /* SettingsView.swift */,
 				5C1E7A30D94B6F2208E71A08 /* Theme.swift */,
 				C66BEC1D1F68205A7A8CF4DC /* GameLogic.swift */,
+				6991864130BAAC2400C1D977 /* quizView.swift */,
 			);
 			path = TapFrenzy;
-			sourceTree = "<group>";
-		};
-		24DFAD7E3B56719996E6F208 /* TapFrenzyTests */ = {
-			isa = PBXGroup;
-			children = (
-				08373860A73CDF7E3B19B73E /* GameLogicTests.swift */,
-			);
-			path = TapFrenzyTests;
-			sourceTree = "<group>";
-		};
-		0F4A94EC4B20B287560995E2 /* TapFrenzyUITests */ = {
-			isa = PBXGroup;
-			children = (
-				24D9888E46D76EF769B20844 /* TapFrenzyUITests.swift */,
-			);
-			path = TapFrenzyUITests;
-			sourceTree = "<group>";
-		};
-		1BADDC1D73C1A20F347483E1 /* Products */ = {
-			isa = PBXGroup;
-			children = (
-				40EA61766946C0CEBF0945B4 /* TapFrenzy.app */,
-				B5E1B14352B97D72F1BCC45F /* TapFrenzyTests.xctest */,
-				380E82AAABEE3D73FDD91FAE /* TapFrenzyUITests.xctest */,
-			);
-			name = Products;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		B61767D7DB558A1F1E497FF2 /* TapFrenzy */ = {
+		46AB4DE2F40C65282C82311C /* TapFrenzyUITests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 94C86E687B7AD02A1B29F08B /* Build configuration list for PBXNativeTarget "TapFrenzy" */;
+			buildConfigurationList = 57B0216D6075BEFFF3C6C567 /* Build configuration list for PBXNativeTarget "TapFrenzyUITests" */;
 			buildPhases = (
-				9089A1DE1DDF3122481EBABA /* Sources */,
-				5168F33626E649A18A20278B /* Frameworks */,
-				D0995FD86A7BBFADD891C911 /* Resources */,
+				1B82B9719B103E4D21565EF8 /* Sources */,
+				F1F836E26849E72D916E33D2 /* Frameworks */,
+				DE18445420C0B79162BA1E90 /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				12910AB179B2FE4F90A1EDF7 /* PBXTargetDependency */,
 			);
-			name = TapFrenzy;
-			productName = TapFrenzy;
-			productReference = 40EA61766946C0CEBF0945B4 /* TapFrenzy.app */;
-			productType = "com.apple.product-type.application";
+			name = TapFrenzyUITests;
+			productName = TapFrenzyUITests;
+			productReference = 380E82AAABEE3D73FDD91FAE /* TapFrenzyUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 		7C6F3B06E869C373BAEBD9D2 /* TapFrenzyTests */ = {
 			isa = PBXNativeTarget;
@@ -172,23 +176,22 @@
 			productReference = B5E1B14352B97D72F1BCC45F /* TapFrenzyTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
-		46AB4DE2F40C65282C82311C /* TapFrenzyUITests */ = {
+		B61767D7DB558A1F1E497FF2 /* TapFrenzy */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 57B0216D6075BEFFF3C6C567 /* Build configuration list for PBXNativeTarget "TapFrenzyUITests" */;
+			buildConfigurationList = 94C86E687B7AD02A1B29F08B /* Build configuration list for PBXNativeTarget "TapFrenzy" */;
 			buildPhases = (
-				1B82B9719B103E4D21565EF8 /* Sources */,
-				F1F836E26849E72D916E33D2 /* Frameworks */,
-				DE18445420C0B79162BA1E90 /* Resources */,
+				9089A1DE1DDF3122481EBABA /* Sources */,
+				5168F33626E649A18A20278B /* Frameworks */,
+				D0995FD86A7BBFADD891C911 /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-				12910AB179B2FE4F90A1EDF7 /* PBXTargetDependency */,
 			);
-			name = TapFrenzyUITests;
-			productName = TapFrenzyUITests;
-			productReference = 380E82AAABEE3D73FDD91FAE /* TapFrenzyUITests.xctest */;
-			productType = "com.apple.product-type.bundle.ui-testing";
+			name = TapFrenzy;
+			productName = TapFrenzy;
+			productReference = 40EA61766946C0CEBF0945B4 /* TapFrenzy.app */;
+			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
 
@@ -200,16 +203,16 @@
 				LastSwiftUpdateCheck = 2600;
 				LastUpgradeCheck = 2600;
 				TargetAttributes = {
-					B61767D7DB558A1F1E497FF2 = {
+					46AB4DE2F40C65282C82311C = {
 						CreatedOnToolsVersion = 26.0;
+						TestTargetID = B61767D7DB558A1F1E497FF2;
 					};
 					7C6F3B06E869C373BAEBD9D2 = {
 						CreatedOnToolsVersion = 26.0;
 						TestTargetID = B61767D7DB558A1F1E497FF2;
 					};
-					46AB4DE2F40C65282C82311C = {
+					B61767D7DB558A1F1E497FF2 = {
 						CreatedOnToolsVersion = 26.0;
-						TestTargetID = B61767D7DB558A1F1E497FF2;
 					};
 				};
 			};
@@ -234,14 +237,14 @@
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		D0995FD86A7BBFADD891C911 /* Resources */ = {
+		A177DD75A4CE1B7CA38FB9A3 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		A177DD75A4CE1B7CA38FB9A3 /* Resources */ = {
+		D0995FD86A7BBFADD891C911 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -258,6 +261,14 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		1B82B9719B103E4D21565EF8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A88AFC012C073E6BC81ACF2A /* TapFrenzyUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		9089A1DE1DDF3122481EBABA /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -266,6 +277,7 @@
 				6D2F8B41EA5C7031F9A82B01 /* Card.swift in Sources */,
 				6D2F8B41EA5C7031F9A82B02 /* CardView.swift in Sources */,
 				6D2F8B41EA5C7031F9A82B03 /* GameView.swift in Sources */,
+				6991864230BAAC2400C1D977 /* quizView.swift in Sources */,
 				6D2F8B41EA5C7031F9A82B04 /* HomeView.swift in Sources */,
 				6D2F8B41EA5C7031F9A82B05 /* Level.swift in Sources */,
 				6D2F8B41EA5C7031F9A82B06 /* LightItUpView.swift in Sources */,
@@ -283,30 +295,150 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		1B82B9719B103E4D21565EF8 /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				A88AFC012C073E6BC81ACF2A /* TapFrenzyUITests.swift in Sources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		EF5E088CD095E238B596D42E /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = B61767D7DB558A1F1E497FF2 /* TapFrenzy */;
-			targetProxy = FDA9C6BF294ECA1E1CE81390 /* PBXContainerItemProxy */;
-		};
 		12910AB179B2FE4F90A1EDF7 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = B61767D7DB558A1F1E497FF2 /* TapFrenzy */;
 			targetProxy = 8D4BA0B21411498221162BBB /* PBXContainerItemProxy */;
 		};
+		EF5E088CD095E238B596D42E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B61767D7DB558A1F1E497FF2 /* TapFrenzy */;
+			targetProxy = FDA9C6BF294ECA1E1CE81390 /* PBXContainerItemProxy */;
+		};
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
+		220A570CD29B816101040841 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.TapFrenzyUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = TapFrenzy;
+			};
+			name = Release;
+		};
+		26A712CC4B3E216C08BD361C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Tap Frenzy";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.TapFrenzy;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		33B060AB642862CE29034C04 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.TapFrenzyTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TapFrenzy.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TapFrenzy";
+			};
+			name = Debug;
+		};
+		35C94972FDBA5C18011EA62B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Tap Frenzy";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.TapFrenzy;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		5EAE4030F9C42DA75847C0C5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.TapFrenzyTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TapFrenzy.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TapFrenzy";
+			};
+			name = Release;
+		};
+		876BBD160AF3F89AD52DC1D8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.TapFrenzyUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = TapFrenzy;
+			};
+			name = Debug;
+		};
 		FA9139DD8B03E3F922556BF8 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -364,155 +496,9 @@
 			};
 			name = Release;
 		};
-		26A712CC4B3E216C08BD361C /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = "Tap Frenzy";
-				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.example.TapFrenzy;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				TARGETED_DEVICE_FAMILY = 1;
-			};
-			name = Debug;
-		};
-		35C94972FDBA5C18011EA62B /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = "Tap Frenzy";
-				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.example.TapFrenzy;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				TARGETED_DEVICE_FAMILY = 1;
-			};
-			name = Release;
-		};
-		33B060AB642862CE29034C04 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				BUNDLE_LOADER = "$(TEST_HOST)";
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				GENERATE_INFOPLIST_FILE = YES;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@loader_path/Frameworks",
-				);
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.example.TapFrenzyTests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				TARGETED_DEVICE_FAMILY = 1;
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TapFrenzy.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TapFrenzy";
-			};
-			name = Debug;
-		};
-		5EAE4030F9C42DA75847C0C5 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				BUNDLE_LOADER = "$(TEST_HOST)";
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				GENERATE_INFOPLIST_FILE = YES;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@loader_path/Frameworks",
-				);
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.example.TapFrenzyTests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				TARGETED_DEVICE_FAMILY = 1;
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TapFrenzy.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TapFrenzy";
-			};
-			name = Release;
-		};
-		876BBD160AF3F89AD52DC1D8 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				GENERATE_INFOPLIST_FILE = YES;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@loader_path/Frameworks",
-				);
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.example.TapFrenzyUITests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				TARGETED_DEVICE_FAMILY = 1;
-				TEST_TARGET_NAME = TapFrenzy;
-			};
-			name = Debug;
-		};
-		220A570CD29B816101040841 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				GENERATE_INFOPLIST_FILE = YES;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@loader_path/Frameworks",
-				);
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.example.TapFrenzyUITests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				TARGETED_DEVICE_FAMILY = 1;
-				TEST_TARGET_NAME = TapFrenzy;
-			};
-			name = Release;
-		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		5BF065D48D8C23D03623AA6A /* Build configuration list for PBXProject "TapFrenzy" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				FA9139DD8B03E3F922556BF8 /* Debug */,
-				FFE2104CCFAB79205AC64460 /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		94C86E687B7AD02A1B29F08B /* Build configuration list for PBXNativeTarget "TapFrenzy" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				26A712CC4B3E216C08BD361C /* Debug */,
-				35C94972FDBA5C18011EA62B /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
 		1F240FF616B2888C660C9A0B /* Build configuration list for PBXNativeTarget "TapFrenzyTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
@@ -527,6 +513,24 @@
 			buildConfigurations = (
 				876BBD160AF3F89AD52DC1D8 /* Debug */,
 				220A570CD29B816101040841 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5BF065D48D8C23D03623AA6A /* Build configuration list for PBXProject "TapFrenzy" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FA9139DD8B03E3F922556BF8 /* Debug */,
+				FFE2104CCFAB79205AC64460 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		94C86E687B7AD02A1B29F08B /* Build configuration list for PBXNativeTarget "TapFrenzy" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				26A712CC4B3E216C08BD361C /* Debug */,
+				35C94972FDBA5C18011EA62B /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
